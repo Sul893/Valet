@@ -24,4 +24,7 @@ dependencyResolutionManagement {
 
 rootProject.name = "Valet"
 include(":app")
- 
+include(":core:network")
+include(":feature:dashboard")
+include(":feature:chat")
+include(":feature:homefeed")
