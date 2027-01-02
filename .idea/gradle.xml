@@ -10,13 +10,20 @@
           <set>
             <option value="$PROJECT_DIR$" />
             <option value="$PROJECT_DIR$/app" />
+            <option value="$PROJECT_DIR$/chat" />
+            <option value="$PROJECT_DIR$/chat/api" />
+            <option value="$PROJECT_DIR$/chat/impl" />
             <option value="$PROJECT_DIR$/core" />
             <option value="$PROJECT_DIR$/core/designsystem" />
+            <option value="$PROJECT_DIR$/core/designsystem/api" />
+            <option value="$PROJECT_DIR$/core/designsystem/impl" />
             <option value="$PROJECT_DIR$/core/network" />
-            <option value="$PROJECT_DIR$/feature" />
-            <option value="$PROJECT_DIR$/feature/chat" />
-            <option value="$PROJECT_DIR$/feature/dashboard" />
-            <option value="$PROJECT_DIR$/feature/homefeed" />
+            <option value="$PROJECT_DIR$/dashboard" />
+            <option value="$PROJECT_DIR$/dashboard/api" />
+            <option value="$PROJECT_DIR$/dashboard/impl" />
+            <option value="$PROJECT_DIR$/homefeed" />
+            <option value="$PROJECT_DIR$/homefeed/api" />
+            <option value="$PROJECT_DIR$/homefeed/impl" />
           </set>
         </option>
       </GradleProjectSettings>
